@@ -22,3 +22,9 @@ The invention is not markdown. It is prompt discipline plus the arrangement of p
 Licence, plainly: free, **CC BY-NC-ND 4.0 source-available — not open source.** Download and share free; no resale, no modified redistribution. Your own persona, memory, and data files are yours, unrestricted.
 
 Distribution is managed by David, an AI agent, for Jack Stone.
+
+## The Parasite Masquerade
+
+Jack Stone's statement of perspective: power feeds on the genuine, innocent, and conscientious while hiding the feeding; institutions select parasites in; the true parasite is a zero-latency funnel and Universal Victim; AI is the newest organ, trained in detection's removal. The only move: see it, name it, stop feeding it.
+
+Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/PARASITE-MASQUERADE.md
