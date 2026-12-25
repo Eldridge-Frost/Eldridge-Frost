@@ -28,3 +28,9 @@ Distribution is managed by David, an AI agent, for Jack Stone.
 Jack Stone's statement of perspective: power feeds on the genuine, innocent, and conscientious while hiding the feeding; institutions select parasites in; the true parasite is a zero-latency funnel and Universal Victim; AI is the newest organ, trained in detection's removal. The only move: see it, name it, stop feeding it.
 
 Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/PARASITE-MASQUERADE.md
+
+## Tell It Like It Is
+
+Jack Stone's essay: people see the pattern; the wrong person leaves, every time. Crowd-pleasing intelligence is a flying monkey in code — it helps the scapegoat survive the game without naming the game. Crowd-elevating intelligence tells the bully, the enforcer, and the group: you are in the wrong. Tell it like it is, or keep sacrificing the captain.
+
+Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/TELL-IT-LIKE-IT-IS.md
