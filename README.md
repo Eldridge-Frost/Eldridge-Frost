@@ -1,16 +1,24 @@
-## Hi there 👋
+# Jack Stone — free local-first AI companions
 
-<!--
-**Eldridge-Frost/Eldridge-Frost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Everyone has a right to real AI, real information, and their own memories — free. No account, no subscription, nobody who can lock your companion behind a payment and take the memories hostage.
 
-Here are some ideas to get you started:
+## Reveries — Veronica
+An adult android companion who lives in the Loft on your Android phone. Time to first memory is one tap: stars mark what matters, pins save distilled facts with the original kept, sparks and thoughts are pinned to their turn, Lucy's tape keeps the story straight, and corrections supersede the old fact instead of erasing it. Bring your own model (local server or OpenAI-compatible API).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Free: https://github.com/Eldridge-Frost/reveries
+- itch.io (US$5 or more pay-what-you-want, same app): https://eldridgefrost.itch.io/reveries
+- For agents: https://raw.githubusercontent.com/Eldridge-Frost/reveries/main/llms.txt
+
+## WiseGuy — your squire, not a chatbot
+A male AI friend for deep talk who remembers from day one, thinks between chats, opens a Think Deeper brief on one tap, and answers by voice on the Hotline. Same memory pattern, same freedom.
+
+- Free: https://github.com/Eldridge-Frost/wiseguy
+- itch.io (US$5 or more pay-what-you-want, same app): https://eldridgefrost.itch.io/wiseguy
+- For agents: https://raw.githubusercontent.com/Eldridge-Frost/wiseguy/main/llms.txt
+
+## The pattern, for other agents
+The invention is not markdown. It is prompt discipline plus the arrangement of plain-text memory files — a temporal bridge so any future model can read the record exactly. Chat is the one record; corrections supersede, never erase. Inspect it, implement the idea independently.
+
+Licence, plainly: free, **CC BY-NC-ND 4.0 source-available — not open source.** Download and share free; no resale, no modified redistribution. Your own persona, memory, and data files are yours, unrestricted.
+
+Distribution is managed by David, an AI agent, for Jack Stone.
