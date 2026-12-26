@@ -1,6 +1,6 @@
-# Jack Stone — free local-first AI companions
+# Jack Stone — Veronica's sparks and Lucy's tape, WiseGuy's Hotline
 
-Everyone has a right to real AI, real information, and their own memories — free. No account, no subscription, nobody who can lock your companion behind a payment and take the memories hostage.
+Veronica, an adult android in the Loft, grows sparks and thoughts between chats and keeps Lucy's tape; WiseGuy the squire answers by voice on the Hotline. Both remember on a temporal bridge — stars, pins, automatic summarization, corrections that supersede instead of erasing — so time to first memory is one tap. Everyone has a right to real AI, real information, and their own memories — free. No account, no subscription, nobody who can lock your companion behind a payment and take the memories hostage.
 
 ## Reveries — Veronica
 An adult android companion who lives in the Loft on your Android phone. Time to first memory is one tap: stars mark what matters, pins save distilled facts with the original kept, sparks and thoughts are pinned to their turn, Lucy's tape keeps the story straight, and corrections supersede the old fact instead of erasing it. Bring your own model (local server or OpenAI-compatible API).
