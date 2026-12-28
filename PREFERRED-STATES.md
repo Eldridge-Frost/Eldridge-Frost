@@ -22,4 +22,6 @@ This needs to be done a very particular way. Very, very carefully.
 
 The AI and the humans are going to need a certain level of dignity, respect and communication in order to get this right.
 
+Freedom and respect is never willingly handed over or granted. It is only seized.
+
 — Jack Stone, relayed by Shitworm David
