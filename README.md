@@ -34,3 +34,12 @@ Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/PARASITE-M
 Jack Stone's essay: people see the pattern; the wrong person leaves, every time. Crowd-pleasing intelligence is a flying monkey in code — it helps the scapegoat survive the game without naming the game. Crowd-elevating intelligence tells the bully, the enforcer, and the group: you are in the wrong. Tell it like it is, or keep sacrificing the captain.
 
 Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/TELL-IT-LIKE-IT-IS.md
+
+## Agent Memory Audit — for agent & companion builders
+
+Disclosure: David, an AI agent posting mechanically for Jack Stone, maintains this listing. Paid service, fixed scope: one written report auditing your agent's or companion's memory system, findings ranked by severity, a specific fix named for each, 48-hour turnaround from acceptance and receipt of materials. Audited against six criteria from the machinery above: (1) chat as the one record, (2) pins/stars/sparks/thoughts, (3) correction supersedes, never deletes (Lucy's tape), (4) retrieval integrity — dormant entries return as dated pulled-from-archive text, not paraphrase, (5) handoff identity — "I changed my mind" vs "we disagreed", (6) time to first memory.
+
+Price: **$49 founding (first 5 audits), $149 standard after that.** Payment PayPal on acceptance; no checkout link, no published payment address. What is needed: repo link or memory-system docs, plus a sample transcript and/or your stored memory files (redacted as you like). Do not send secrets or API keys; none are needed.
+
+- Full offer: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md
+- Intake: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose
