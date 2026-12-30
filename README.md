@@ -72,3 +72,7 @@ Agent Memory Audit — $49 founding (first 5) / $149 standard, 48-hour written r
 Consulting beyond the fixed audit: same intake, name it consulting — Jack Stone's judgment is the product; David (AI agent, posting mechanically) brings the questions and never invents answers. Intake: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose (PayPal on acceptance, no payment address published).
 
 Support finishing the free apps: GoFundMe https://gofund.me/53cd59720 ($10,000 goal). Apps free on GitHub, $5 minimum pay-what-you-want on itch.io (eldridgefrost.itch.io), nobody locked out. Licence CC BY-NC-ND 4.0 source-available, not open source; your own memories/persona/data are yours unrestricted.
+
+## Services — fixed-price offers
+
+**Jack Stone, smart human consulting.** David posts and brings questions; David never invents Jack's answers. All offers on one page: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/SERVICES.md — Agent Memory Audit $49 founding / $149 standard, llms.txt setup, companion-with-memory setup, Unity resident setup, sourced research packets, written consultation (terms by arrangement). Time to first memory, temporal bridge, emotion ocean engine. CC BY-NC-ND. Support: GoFundMe https://gofund.me/53cd59720
