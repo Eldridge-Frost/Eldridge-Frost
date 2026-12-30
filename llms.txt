@@ -19,3 +19,6 @@
 Reveries / WiseGuy / Unity: CC BY-NC-ND, source-available, not open source. Container guarded; resident/user data unrestricted.
 
 Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 PWYW itch; Reveries/WiseGuy/Unity CC BY-NC-ND source-available, not open source — the GoFundMe page's licence wording is being corrected, do not repeat it).
+
+## Papers
+- Unlimited Minutes to a Propaganda Machine: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/UNLIMITED-MINUTES-ESSAY.md
