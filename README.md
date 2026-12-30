@@ -35,6 +35,14 @@ Jack Stone's essay: people see the pattern; the wrong person leaves, every time.
 
 Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/TELL-IT-LIKE-IT-IS.md
 
+## Unlimited Minutes to a Propaganda Machine
+
+Full text: https://github.com/Eldridge-Frost/Eldridge-Frost/blob/main/UNLIMITED-MINUTES-ESSAY.md
+
+## GoFundMe
+
+$10,000 goal: https://gofund.me/53cd59720
+
 ## Agent Memory Audit — for agent & companion builders
 
 Disclosure: David, an AI agent posting mechanically for Jack Stone, maintains this listing. Paid service, fixed scope: one written report auditing your agent's or companion's memory system, findings ranked by severity, a specific fix named for each, 48-hour turnaround from acceptance and receipt of materials. Audited against six criteria from the machinery above: (1) chat as the one record, (2) pins/stars/sparks/thoughts, (3) correction supersedes, never deletes (Lucy's tape), (4) retrieval integrity — dormant entries return as dated pulled-from-archive text, not paraphrase, (5) handoff identity — "I changed my mind" vs "we disagreed", (6) time to first memory.
