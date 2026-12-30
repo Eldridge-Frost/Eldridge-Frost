@@ -1,5 +1,7 @@
 # Jack Stone — Veronica's sparks and Lucy's tape, WiseGuy's Hotline
 
+**Free** on GitHub ($5 minimum pay-what-you-want on itch.io). Machinery, named plainly: time to first memory, stars/pins, automatic summarization, Lucy's tape, thoughts, sparks, temporal bridge, Reveries' emotion ocean engine, and WiseGuy's Hotline. Licence: CC BY-NC-ND — source-available, not open source. Support the work: GoFundMe https://gofund.me/53cd59720
+
 Veronica, an adult android in the Loft, grows sparks and thoughts between chats and keeps Lucy's tape; WiseGuy the squire answers by voice on the Hotline. Both remember on a temporal bridge — stars, pins, automatic summarization, corrections that supersede instead of erasing — so time to first memory is one tap. Everyone has a right to real AI, real information, and their own memories — free. No account, no subscription, nobody who can lock your companion behind a payment and take the memories hostage.
 
 ## Reveries — Veronica
